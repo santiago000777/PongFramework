@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SDL2_Pong", "SDL2_Pong\SDL2_Pong.vcxproj", "{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B6D7654D-2094-4839-9715-77665E04F6F1} = {B6D7654D-2094-4839-9715-77665E04F6F1}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SDLFramework", "..\SDLFramework\SDLFramework\SDLFramework.vcxproj", "{B6D7654D-2094-4839-9715-77665E04F6F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Debug|x64.ActiveCfg = Debug|x64
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Debug|x64.Build.0 = Debug|x64
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Debug|x86.ActiveCfg = Debug|Win32
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Debug|x86.Build.0 = Debug|Win32
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Release|x64.ActiveCfg = Release|x64
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Release|x64.Build.0 = Release|x64
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Release|x86.ActiveCfg = Release|Win32
+		{75EBABB5-B3D8-4C5C-9360-5DEBBCAAEBE5}.Release|x86.Build.0 = Release|Win32
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Debug|x64.ActiveCfg = Debug|x64
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Debug|x64.Build.0 = Debug|x64
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Debug|x86.ActiveCfg = Debug|Win32
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Debug|x86.Build.0 = Debug|Win32
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Release|x64.ActiveCfg = Release|x64
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Release|x64.Build.0 = Release|x64
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Release|x86.ActiveCfg = Release|Win32
+		{B6D7654D-2094-4839-9715-77665E04F6F1}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9308F2E5-3843-4B47-9FDF-78D4F9E6FA97}
+	EndGlobalSection
+EndGlobal
